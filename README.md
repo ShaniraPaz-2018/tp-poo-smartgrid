@@ -53,4 +53,4 @@ Java · POO · JUnit · Eclipse
 
 ## Autores
 
-Trabajo realizado en grupo por Lautaro y Shanira Rocío.
+Trabajo realizado en grupo por Lautaro, Shanira y Rocio.
